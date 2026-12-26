@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gkan"
+version = "0.1.0"
+description = "Graph Kolmogorov-Arnold Networks (arXiv:2406.06470) in PyTorch"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1", "numpy"]
+
+[project.optional-dependencies]
+experiments = ["matplotlib"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["gkan"]
